@@ -65,6 +65,10 @@
 .sutra-playing{background:rgba(165,127,63,.13);border-radius:6px;box-shadow:inset 3px 0 0 var(--bronze);transition:background .2s}
 .sutra-paragraph,.sutra-verse>span,.sutra-mantra-line{cursor:pointer}
 
-/* 折叠屏与大屏明显放大适配（外屏 1.12x，折叠屏展开内屏 1.22x，保持原布局结构不变） */
-body { zoom: 1.12; }
-@media (min-width: 600px) { body { zoom: 1.22; } }
+/* 折叠屏与大屏温和放大适配（约 +10%–14%，保持原布局结构不变） */
+body { font-size: 17px; line-height: 1.85; }
+.sutra-body, .line, .note, .explain, p { font-size: 16.5px; line-height: 1.9; }
+@media (min-width: 600px) {
+  body { font-size: 18px; }
+  .sutra-body, .line, .note, .explain, p { font-size: 18px; }
+}
